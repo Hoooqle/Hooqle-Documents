@@ -1,0 +1,7 @@
+{
+  "name": "Hooqle Documents",
+  "description": "A web-based document editor inspired by Google Docs, featuring a rich text editing interface, save functionality, and an animated splash screen.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
